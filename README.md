@@ -1144,6 +1144,10 @@ When you use bigger MLCC caps, like X5R, Y5V, etc.  The capacitance changes over
 
 Be careful.
 
+## Kicad Markdown Guide
+
+![https://github.com/user-attachments/assets/5801bbb7-1619-4f88-9810-9810ea7164e4](https://github.com/user-attachments/assets/5801bbb7-1619-4f88-9810-9810ea7164e4)
+
 ## Making PCBs
 
 1. Ingredients:
